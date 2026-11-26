@@ -1,0 +1,8 @@
+{
+  "name": "Laboratório de Informática - Estação 1",
+  "description": "Aplicação educativa interativa para alunos do 5.º e 6.º anos explorarem os componentes do computador através de diagramas, desafios por níveis e questionário final.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
